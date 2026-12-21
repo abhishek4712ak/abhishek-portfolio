@@ -64,8 +64,8 @@ Expected Graduation: 2027
 - **Email:** abhishek4712ak1@gmail.com
 - **GitHub:** [abhishek4712ak](https://github.com/abhishek4712ak)
 - **LinkedIn:** [Abhishek Kumar Kushwaha](https://www.linkedin.com/in/abhishek4712ak/)
-- **Instagram:** [Weblytics Studio](https://www.instagram.com/team.weblytics/)
-- **YouTube:** [Weblytics Studio](https://www.youtube.com/@team.weblytics)
+- **Instagram:** [Weblytics Studio](https://www.instagram.com/bytes_coding/)
+- **YouTube:** [Weblytics Studio](https://www.youtube.com/@bytes.coding)
 
 ---
 
